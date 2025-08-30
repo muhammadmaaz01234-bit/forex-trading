@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forex Trading | Join Telegram</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin:0;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:#0a0f1a;
+      color:#fff;
+      user-select: none; /* Disable text copy */
+    }
+    a { text-decoration:none; color:inherit; }
+    .hero {
+      display:flex; flex-direction:column; justify-content:center; align-items:center;
+      height:100vh; text-align:center;
+      background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      padding:20px;
+    }
+    .hero h1 {
+      font-size:45px; margin:0;
+      background:linear-gradient(90deg,#00ff9d,#00c6ff);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+    .hero p { font-size:18px; max-width:600px; margin:20px auto; color:#ddd; }
+    .btn {
+      margin-top:25px; padding:14px 35px;
+      background:linear-gradient(90deg,#00ff9d,#00c6ff);
+      color:#000; font-weight:bold; border-radius:50px;
+      font-size:18px; box-shadow:0 0 20px rgba(0,198,255,0.6);
+      transition:0.3s;
+    }
+    .btn:hover { transform:scale(1.05); }
+    .features {
+      padding:60px 20px; text-align:center; background:#101522;
+    }
+    .features h2 {
+      font-size:32px;
+      background:linear-gradient(90deg,#00ff9d,#00c6ff);
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    }
+    .cards {
+      display:flex; flex-wrap:wrap; justify-content:center;
+      gap:25px; margin-top:40px;
+    }
+    .card {
+      background:#0a0f1a; padding:35px 25px;
+      border-radius:16px;
+      box-shadow:0 0 20px rgba(0,198,255,0.2);
+      flex:1 1 280px; max-width:300px;
+      cursor:pointer; transition:0.3s;
+    }
+    .card:hover { transform:translateY(-8px); box-shadow:0 0 30px rgba(0,198,255,0.4); }
+    .card h3 { margin-bottom:15px; }
+    .card p { color:#ccc; font-size:15px; }
+    .footer {
+      background:#0a0f1a; padding:25px; text-align:center; font-size:14px; color:#aaa;
+    }
+    /* Disable Right Click */
+    body { -webkit-touch-callout: none; }
+  </style>
+  <script>
+    // Disable right-click & F12
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.onkeydown = function(e) {
+      if(e.keyCode == 123 || (e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0))) || (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0))) {
+        return false;
+      }
+    }
+    // Function to open links with fallbacks
+    function openTelegram() {
+      var links = [
+        "tg://resolve?domain=XauusdMaster0001",
+        "https://t.me/XauusdMaster0001",
+        "https://telegram.me/XauusdMaster0001"
+      ];
+      for (let i=0;i<links.length;i++) {
+        window.open(links[i], "_blank");
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Forex Trading Signals</h1>
+    <p>Get daily profitable Forex signals, live market updates, and smart trading tips directly on Telegram. 🚀</p>
+    <a href="javascript:void(0)" onclick="openTelegram()" class="btn">📩 Join Our Telegram</a>
+  </div>
+
+  <!-- Features -->
+  <div class="features">
+    <h2>Why Join Us?</h2>
+    <div class="cards">
+      <div class="card" onclick="openTelegram()">
+        <h3 style="color:#00ff9d;">📊 Daily Signals</h3>
+        <p>Accurate Forex buy/sell signals with entry, TP & SL levels.</p>
+      </div>
+      <div class="card" onclick="openTelegram()">
+        <h3 style="color:#00c6ff;">📈 Market Insights</h3>
+        <p>Stay ahead with technical & fundamental analysis updates.</p>
+      </div>
+      <div class="card" onclick="openTelegram()">
+        <h3 style="color:#00ff9d;">💡 Expert Support</h3>
+        <p>Get guidance from experienced traders & improve skills.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2025 Forex Trading Signals. All Rights Reserved.</p>
+    <p>Follow us on <a href="javascript:void(0)" onclick="openTelegram()" style="color:#00c6ff;">Telegram</a></p>
+  </div>
+
+</body>
+</html>
